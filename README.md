@@ -84,6 +84,47 @@ I ran `ipconfig /all` again to confirm that the static IP address, subnet mask, 
 
 This phase helped me understand how to set up a Windows Server, configure virtual networking, assign static IP addresses, and troubleshoot network connectivity using Windows commands.
 
+## Phase 2: Active Directory Setup
+
+### Installing Active Directory Domain Services
+
+I opened Server Manager and installed the Active Directory Domain Services role along with the required management tools.
+
+![AD DS Role Selection](AD-Lab-Screenshots/07-active-directory-role-selection.png)
+
+![AD DS Installation](AD-Lab-Screenshots/08-active-directory-installation.png)
+
+### Creating the Domain
+
+After installing AD DS, I promoted DC01 to a domain controller and created a new forest called corporate.test.
+
+![Forest Configuration](AD-Lab-Screenshots/09-active-directory-forest-configuration.png)
+
+I enabled the DNS Server and Global Catalog options and configured a Directory Services Restore Mode password.
+
+![Domain Controller Options](AD-Lab-Screenshots/10-domain-controller-options.png)
+
+Before starting the installation, I ran the prerequisites check to make sure the server met the deployment requirements.
+
+![Prerequisites Check](AD-Lab-Screenshots/11-domain-controller-prerequisites.png)
+
+### Verifying the Domain Controller
+
+After the server restarted, I signed in using the domain Administrator account. I used several Windows commands to verify the domain configuration and check that NETLOGON and SYSVOL were available.
+
+![Domain Controller Verification](AD-Lab-Screenshots/12-domain-controller-verification.png)
+
+### Verifying DNS
+
+I used nslookup to verify hostname resolution and check the LDAP service record. Although I initially received a DNS timeout warning, the queries returned the correct records.
+
+I also ran `dcdiag /test:dns /DnsRecordRegistration` to check DNS functionality. Both the connectivity and DNS tests passed.
+
+![DNS Verification](AD-Lab-Screenshots/13-dns-record-verification.png)
+
+### What I Learned
+
+This phase helped me understand how a Windows Server becomes a domain controller, how Active Directory domains and forests are organized, and why DNS is important for domain authentication.
 
 # Skills Developed
 - System Administration
