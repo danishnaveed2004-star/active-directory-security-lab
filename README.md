@@ -22,7 +22,7 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 - [ ] Provision and configure virtual machines.
 - [x] Install Active Directory Domain Services.
 - [x] Configure a domain controller and DNS.
-- [ ] Create organizational units and user accounts.
+- [x] Create organizational units and user accounts.
 - [ ] Join a workstation to the domain.
 - [ ] Configure security groups and permissions.
 - [ ] Implement Group Policy security settings.
@@ -125,6 +125,58 @@ I also ran `dcdiag /test:dns /DnsRecordRegistration` to check DNS functionality.
 ### What I Learned
 
 This phase helped me understand how a Windows Server becomes a domain controller, how Active Directory domains and forests are organized, and why DNS is important for domain authentication.
+
+## Phase 3: User and Group Management
+
+### Creating Organizational Units
+
+I used Active Directory Users and Computers to create organizational units for IT, HR, Finance, and Workstations. This allows me to organize employee accounts and computers based on their purpose within the company.
+
+![Organizational Units](AD-Lab-Screenshots/14-organizational-units.png)
+
+### Creating Employee Accounts
+
+I created six fictional employee accounts across three departments. I used a consistent username format and required users to change their temporary passwords at their first login.
+
+![User Account Creation](AD-Lab-Screenshots/15-user-account-creation.png)
+
+#### IT Department
+
+![IT Accounts](AD-Lab-Screenshots/16-it-user-accounts.png)
+
+#### HR Department
+
+![HR Accounts](AD-Lab-Screenshots/17-hr-user-accounts.png)
+
+#### Finance Department
+
+![Finance Accounts](AD-Lab-Screenshots/18-finance-user-accounts.png)
+
+### Creating Security Groups
+
+I created global security groups for each department to make managing employee access easier.
+
+![Security Group Configuration](AD-Lab-Screenshots/19-security-group-creation.png)
+
+### Assigning Group Membership
+
+I added each employee to their department's security group.
+
+| Security Group | Members |
+|---|---|
+| IT-Users | Alex Morgan, Ryan Miller |
+| HR-Users | Sarah Johnson, Emily Davis |
+| Finance-Users | James Wilson, Michael Brown |
+
+![IT Group Members](AD-Lab-Screenshots/20-it-group-members.png)
+
+![HR Group Members](AD-Lab-Screenshots/21-hr-group-members.png)
+
+![Finance Group Members](AD-Lab-Screenshots/22-finance-group-members.png)
+
+### What I Learned
+
+This phase helped me understand the difference between organizational units and security groups, how employee accounts are created, and how group membership can be used to manage access based on job responsibilities.
 
 # Skills Developed
 - System Administration
