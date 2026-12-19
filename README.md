@@ -20,8 +20,8 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 
 # Project Objectives
 - [ ] Provision and configure virtual machines.
-- [ ] Install Active Directory Domain Services.
-- [ ] Configure a domain controller and DNS.
+- [x] Install Active Directory Domain Services.
+- [x] Configure a domain controller and DNS.
 - [ ] Create organizational units and user accounts.
 - [ ] Join a workstation to the domain.
 - [ ] Configure security groups and permissions.
