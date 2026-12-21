@@ -184,43 +184,43 @@ This phase helped me understand the difference between organizational units and 
 
 I created a Windows 11 Pro virtual machine named CLIENT01 to simulate an employee workstation in a corporate environment.
 
-![Workstation Setup](screenshots/23-client01-vm-configuration.png)
+![Workstation Setup](AD-Lab-Screenshots/23-client-vm-configuration.png)
 
 I verified the computer name using the `hostname` command.
 
-![Hostname Verification](screenshots/24-client01-hostname.png)
+![Hostname Verification](AD-Lab-Screenshots/24-client01-hostname.png)
 
 ### Configuring Network Connectivity
 
 I connected CLIENT01 to the AD-Project internal network so it could communicate with the domain controller.
 
-![Client Network Configuration](screenshots/25-client01-network-configuration.png)
+![Client Network Configuration](AD-Lab-Screenshots/25-client01-network-configuration.png)
 
 I assigned CLIENT01 a static IP address of 192.168.10.20 and configured DC01 (192.168.10.10) as its DNS server.
 
-![Static IP Configuration](screenshots/26-client01-static-ip.png)
+![Static IP Configuration](AD-Lab-Screenshots/26-client01-static-ip.png)
 
 I used ping and nslookup to verify network connectivity, DNS resolution, and domain controller discovery.
 
-![Domain Connectivity](screenshots/27-domain-connectivity-verification.png)
+![Domain Connectivity](AD-Lab-Screenshots/27-domain-connectivity-verification.png)
 
 ### Joining the Active Directory Domain
 
 After verifying connectivity, I joined CLIENT01 to the corporate.test domain using domain administrator credentials.
 
-![Successful Domain Join](screenshots/28-domain-join-success.png)
+![Successful Domain Join](AD-Lab-Screenshots/28-domain-join-success.png)
 
 I moved CLIENT01 into the Workstations organizational unit to prepare it for centralized management and Group Policy configuration.
 
-![Workstations OU](screenshots/29-client01-workstations-ou.png)
+![Workstations OU](AD-Lab-Screenshots/29-client01-workstations-ou.png)
 
 ### Testing Domain User Authentication
 
 I logged into CLIENT01 using Alex Morgan's domain account. The user was required to change their temporary password before signing in.
 
-I ran the `whoami` command to verify that the workstation authenticated the user through the corporate.test domain.
+I ran the `whoami` command to verify the domain user identity.
 
-![Domain User Authentication](screenshots/30-domain-user-login.png)
+![Domain User Authentication](AD-Lab-Screenshots/30-domain-user-login.png)
 
 ### What I Learned
 
