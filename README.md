@@ -23,8 +23,8 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 - [x] Install Active Directory Domain Services.
 - [x] Configure a domain controller and DNS.
 - [x] Create organizational units and user accounts.
-- [ ] Join a workstation to the domain.
-- [ ] Configure security groups and permissions.
+- [x] Join a workstation to the domain.
+- [x] Configure security groups and permissions.
 - [ ] Implement Group Policy security settings.
 - [ ] Perform password resets and account management.
 - [ ] Investigate authentication and security logs.
