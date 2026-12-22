@@ -25,7 +25,7 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 - [x] Create organizational units and user accounts.
 - [x] Join a workstation to the domain.
 - [x] Configure security groups and permissions.
-- [ ] Implement Group Policy security settings.
+- [x] Implement Group Policy security settings.
 - [ ] Perform password resets and account management.
 - [ ] Investigate authentication and security logs.
 - [ ] Automate administrative tasks using PowerShell.
@@ -271,6 +271,54 @@ While logged in as Alex Morgan, I attempted to access the HR and Finance network
 ### What I Learned
 
 This phase helped me understand the difference between NTFS and sharing permissions, how security groups control access to company resources, and how to implement least privilege through role-based access control.
+
+## Phase 6: Group Policy Management
+
+### Configuring Domain Password Policy
+
+I modified the Default Domain Policy to require a minimum password length of 14 characters while maintaining password complexity requirements and a history of 24 passwords.
+
+![Domain Password Policy](AD-Lab-Screenshots/41-domain-password-policy.png)
+
+### Configuring Account Lockout Policy
+
+I configured the domain to lock user accounts after five failed login attempts. The lockout duration and reset counter were set to 15 minutes to help protect against repeated password-guessing attempts.
+
+![Account Lockout Policy](AD-Lab-Screenshots/42-account-lockout-policy.png)
+
+### Creating a Workstation Security GPO
+
+I created a Group Policy Object named Workstation Security Policy and linked it to the Workstations organizational unit.
+
+![Workstation Security GPO](AD-Lab-Screenshots/43-workstation-security-gpo.png)
+
+I configured the machine inactivity limit to 120 seconds to automatically lock unattended workstations.
+
+![Workstation Inactivity Policy](AD-Lab-Screenshots/44-workstation-inactivity-policy.png)
+
+### Applying and Verifying Group Policy
+
+I used the gpupdate /force command to refresh Group Policy settings on DC01 and CLIENT01.
+
+![Group Policy Update](AD-Lab-Screenshots/45-group-policy-update.png)
+
+I ran gpresult /r /scope computer to confirm that CLIENT01 received both the Default Domain Policy and Workstation Security Policy.
+
+![Group Policy Verification](AD-Lab-Screenshots/46-applied-group-policy-verification.png)
+
+I also used net accounts /domain on DC01 to verify the effective domain password and account lockout settings.
+
+![Domain Account Policy Verification](AD-Lab-Screenshots/47-domain-account-policy-verification.png)
+
+### Testing Workstation Security
+
+I left CLIENT01 inactive and verified that Windows automatically displayed the lock screen.
+
+![Automatic Workstation Lock](AD-Lab-Screenshots/48-automatic-workstation-lock.png)
+
+### What I Learned
+
+This phase helped
 
 # Skills Developed
 - System Administration
