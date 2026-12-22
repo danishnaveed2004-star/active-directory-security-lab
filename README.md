@@ -226,6 +226,52 @@ I ran the `whoami` command to verify the domain user identity.
 
 This phase helped me understand how workstations communicate with a domain controller, how DNS supports Active Directory, and how employees authenticate using centrally managed domain accounts.
 
+## Phase 5: Security Groups and Access Control
+
+### Creating Department Shared Folders
+
+I created three department folders on DC01 to simulate shared company resources for IT, HR, and Finance.
+
+![Department Shared Folders](AD-Lab-Screenshots/31-department-shared-folders.png)
+
+### Configuring NTFS Permissions
+
+I disabled permission inheritance and removed unnecessary default permissions from each department folder. I assigned Modify permissions to the corresponding security group while retaining Full Control for administrators and SYSTEM.
+
+![IT NTFS Permissions](AD-Lab-Screenshots/32-it-folder-ntfs-permissions.png)
+
+![HR NTFS Permissions](AD-Lab-Screenshots/33-hr-folder-ntfs-permissions.png)
+
+![Finance NTFS Permissions](AD-Lab-Screenshots/34-finance-folder-ntfs-permissions.png)
+
+### Configuring Network Sharing
+
+I configured network shares for each department and assigned Change and Read permissions to the appropriate security groups. I removed the Everyone group to restrict unnecessary access.
+
+![IT Sharing Permissions](AD-Lab-Screenshots/35-it-share-permissions.png)
+
+![HR Sharing Permissions](AD-Lab-Screenshots/36-hr-share-permissions.png)
+
+![Finance Sharing Permissions](AD-Lab-Screenshots/37-finance-share-permissions.png)
+
+### Testing Authorized Access
+
+I logged into CLIENT01 as Alex Morgan, an IT department employee. I successfully accessed the IT network share and created a text file to verify write permissions.
+
+![Authorized Access](AD-Lab-Screenshots/38-it-authorized-access.png)
+
+### Testing Unauthorized Access
+
+While logged in as Alex Morgan, I attempted to access the HR and Finance network shares. Both attempts were denied because the account did not belong to the required security groups.
+
+![HR Access Denied](AD-Lab-Screenshots/39-hr-unauthorized-access.png)
+
+![Finance Access Denied](AD-Lab-Screenshots/40-finance-unauthorized-access.png)
+
+### What I Learned
+
+This phase helped me understand the difference between NTFS and sharing permissions, how security groups control access to company resources, and how to implement least privilege through role-based access control.
+
 # Skills Developed
 - System Administration
 - Identity and Access Management (IAM)
