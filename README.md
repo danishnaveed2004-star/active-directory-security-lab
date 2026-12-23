@@ -399,21 +399,21 @@ Monitor and investigate Windows Security logs to identify authentication activit
 
 ### Screenshots
 
-![Windows Security Logs](screenshots/59-windows-security-event-logs.png)
+![Windows Security Logs](59-windows-security-event-logs.png)
 
-![Successful Logon](screenshots/60-successful-logon-event.png)
+![Successful Logon](60-successful-logon-event.png)
 
-![Failed Logon](screenshots/61-failed-logon-event.png)
+![Failed Logon](61-failed-logon-event.png)
 
-![Account Lockout](screenshots/62-account-lockout-event.png)
+![Account Lockout](62-account-lockout-event.png)
 
-![Password Reset](screenshots/63-password-reset-event.png)
+![Password Reset](63-password-reset-event.png)
 
-![Account Disabled](screenshots/64-account-disabled-event.png)
+![Account Disabled](64-account-disabled-event.png)
 
-![Account Enabled](screenshots/65-account-enabled-event.png)
+![Account Enabled](65-account-enabled-event.png)
 
-![Account Unlocked](screenshots/66-account-unlocked-event.png)
+![Account Unlocked](66-account-unlocked-event.png)
 
 ### Skills Demonstrated
 - Windows Event Viewer
