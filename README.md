@@ -27,7 +27,7 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 - [x] Configure security groups and permissions.
 - [x] Implement Group Policy security settings.
 - [x] Perform password resets and account management.
-- [ ] Investigate authentication and security logs.
+- [x] Investigate authentication and security logs.
 - [ ] Automate administrative tasks using PowerShell.
 
 ## Phase 1: Server and Network Setup
