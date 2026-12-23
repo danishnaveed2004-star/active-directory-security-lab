@@ -26,7 +26,7 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 - [x] Join a workstation to the domain.
 - [x] Configure security groups and permissions.
 - [x] Implement Group Policy security settings.
-- [ ] Perform password resets and account management.
+- [x] Perform password resets and account management.
 - [ ] Investigate authentication and security logs.
 - [ ] Automate administrative tasks using PowerShell.
 
@@ -319,6 +319,58 @@ I left CLIENT01 inactive and verified that Windows automatically displayed the l
 ### What I Learned
 
 This phase helped
+
+## Phase 7: Help Desk and Account Management
+
+### Performing a Password Reset
+
+I simulated a help desk request from an employee who forgot his password. Using Active Directory Users and Computers, I reset Ryan Miller's password and required him to change it at his next login.
+
+![Employee Password Reset](AD-Lab-Screenshots/49-employee-password-reset.png)
+
+![Forced Password Change](AD-Lab-Screenshots/50-forced-password-change.png)
+
+I verified that Ryan successfully changed his password and regained access to CLIENT01.
+
+![Successful Account Recovery](AD-Lab-Screenshots/51-successful-account-recovery.png)
+
+### Resolving an Account Lockout
+
+I simulated multiple incorrect login attempts to test the account lockout policy configured in Phase 6.
+
+![Account Lockout](AD-Lab-Screenshots/52-account-lockout.png)
+
+I unlocked Ryan's account through Active Directory Users and Computers without resetting his password again.
+
+![Account Unlock](AD-Lab-Screenshots/53-account-unlock.png)
+
+I verified that Ryan could successfully sign in after his account was unlocked.
+
+![Login After Account Unlock](AD-Lab-Screenshots/54-login-after-account-unlock.png)
+
+### Employee Account Offboarding
+
+I simulated an employee offboarding scenario by disabling Ryan's Active Directory account.
+
+![Disabled User Account](AD-Lab-Screenshots/55-disabled-user-account.png)
+
+I attempted to sign in using the employee's correct credentials and confirmed that access was denied.
+
+![Disabled Account Login Denied](AD-Lab-Screenshots/56-disabled-account-login-denied.png)
+
+### Restoring Employee Access
+
+I re-enabled Ryan's account to simulate an authorized access restoration request.
+
+![Enabled User Account](AD-Lab-Screenshots/57-enabled-user-account.png)
+
+I verified that the employee could successfully authenticate again using his existing password.
+
+![Restored Account Access](AD-Lab-Screenshots/58-reenabled-account-login.png)
+
+### What I Learned
+
+This phase gave me hands-on experience performing common IT help desk tasks, including password resets, account unlocks, employee offboarding, and restoring user access through Active Directory.
 
 # Skills Developed
 - System Administration
