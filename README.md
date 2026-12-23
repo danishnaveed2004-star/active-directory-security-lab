@@ -19,7 +19,7 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 | CLIENT01 | Windows 11 Pro | Employee Workstation |
 
 # Project Objectives
-- [ ] Provision and configure virtual machines.
+- [x] Provision and configure virtual machines.
 - [x] Install Active Directory Domain Services.
 - [x] Configure a domain controller and DNS.
 - [x] Create organizational units and user accounts.
@@ -28,7 +28,7 @@ Hands-on Active Directory lab demonstrating Windows Server administration, ident
 - [x] Implement Group Policy security settings.
 - [x] Perform password resets and account management.
 - [x] Investigate authentication and security logs.
-- [ ] Automate administrative tasks using PowerShell.
+- [x] Automate administrative tasks using PowerShell.
 
 ## Phase 1: Server and Network Setup
 
@@ -426,6 +426,100 @@ Monitor and investigate Windows Security logs to identify authentication activit
 
 ### Outcome
 Successfully investigated security events across a domain controller and domain-joined workstation. Verified that authentication failures, account lockouts, and administrative account changes were recorded in Windows Security logs.
+
+## Phase 9: PowerShell Administration and Employee Onboarding
+
+In this phase, I used Windows PowerShell to manage Active Directory users, security groups, and domain resources. I simulated onboarding a new IT employee and tested departmental access permissions.
+
+### Tasks Completed
+
+- Retrieved Active Directory domain information.
+- Enumerated domain user accounts and security groups.
+- Audited departmental group memberships.
+- Identified disabled and locked user accounts.
+- Created a new employee account using PowerShell.
+- Troubleshot password policy errors without weakening security settings.
+- Configured a mandatory password change at first login.
+- Assigned the employee to the IT security group.
+- Verified successful domain authentication.
+- Tested departmental access restrictions.
+
+### Access Control Results
+
+| Department | Expected Access | Result |
+|---|---|---|
+| IT | Allowed | Access granted |
+| HR | Denied | Access denied |
+| Finance | Denied | Access denied |
+
+### Screenshots
+
+**Domain Information**
+
+![Domain Information](AD-Lab-Screenshots/67-powershell-domain-info.png)
+
+**Domain User Accounts**
+
+![User Accounts](AD-Lab-Screenshots/68-powershell-user-list.png)
+
+**Security Groups**
+
+![Security Groups](AD-Lab-Screenshots/69-powershell-security-groups.png)
+
+**Group Membership Audit**
+
+![Group Members](AD-Lab-Screenshots/70-powershell-group-members.png)
+
+**Account Status Audit**
+
+![Account Status](AD-Lab-Screenshots/71-powershell-account-status.png)
+
+**Employee Account Creation**
+
+![User Creation](AD-Lab-Screenshots/72-powershell-user-creation.png)
+
+**Security Group Assignment**
+
+![Group Assignment](AD-Lab-Screenshots/73-powershell-group-assignment.png)
+
+**Successful Domain Login**
+
+![Domain Login](AD-Lab-Screenshots/74-powershell-user-login.png)
+
+**Authorized IT Access**
+
+![IT Access](AD-Lab-Screenshots/75-powershell-user-access.png)
+
+**Unauthorized HR Access**
+
+![HR Access Denied](AD-Lab-Screenshots/76-powershell-hr-access-denied.png)
+
+**Unauthorized Finance Access**
+
+![Finance Access Denied](AD-Lab-Screenshots/77-powershell-finance-access-denied.png)
+
+## Project Conclusion
+
+Throughout this project, I built and secured a simulated corporate Active Directory environment using Windows Server, Windows 11, and Oracle VirtualBox.
+
+I configured a domain controller, managed organizational units, created employee accounts, implemented security groups, configured departmental file shares, and enforced security policies through Group Policy.
+
+I also simulated common IT help desk responsibilities, including password resets, account lockouts, account recovery, and employee account management. Using Windows Event Viewer, I investigated authentication events and monitored account management activities.
+
+In the final phase, I used PowerShell to perform administrative tasks and simulate employee onboarding while verifying departmental access restrictions.
+
+This project strengthened my hands-on experience in enterprise IT administration, cybersecurity, identity management, access control, security monitoring, and technical troubleshooting.
+
+### Skills Demonstrated
+
+- Windows PowerShell
+- Active Directory administration
+- Identity and Access Management (IAM)
+- Role-Based Access Control (RBAC)
+- Employee onboarding
+- Account auditing
+- Technical troubleshooting
+- Principle of Least Privilege
 
 # Skills Developed
 - System Administration
