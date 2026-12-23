@@ -372,6 +372,61 @@ I verified that the employee could successfully authenticate again using his exi
 
 This phase gave me hands-on experience performing common IT help desk tasks, including password resets, account unlocks, employee offboarding, and restoring user access through Active Directory.
 
+## Phase 8 – Security Monitoring and Event Log Analysis
+
+### Objective
+Monitor and investigate Windows Security logs to identify authentication activity, account management changes, and potential security incidents within the Active Directory environment.
+
+### Tasks Completed
+- Investigated Windows Security logs using Event Viewer.
+- Identified successful and failed authentication events.
+- Verified account lockout policy enforcement.
+- Audited password reset activity.
+- Tracked account disablement, re-enablement, and unlock activity.
+- Analyzed event details across DC01 and CLIENT01.
+
+### Security Events Investigated
+
+| Event ID | Description | Result |
+|---|---|---|
+| 4624 | Successful logon | Verified |
+| 4625 | Failed logon | Verified |
+| 4740 | Account lockout | Verified |
+| 4724 | Password reset | Verified |
+| 4725 | Account disabled | Verified |
+| 4722 | Account enabled | Verified |
+| 4767 | Account unlocked | Verified |
+
+### Screenshots
+
+![Windows Security Logs](screenshots/59-windows-security-event-logs.png)
+
+![Successful Logon](screenshots/60-successful-logon-event.png)
+
+![Failed Logon](screenshots/61-failed-logon-event.png)
+
+![Account Lockout](screenshots/62-account-lockout-event.png)
+
+![Password Reset](screenshots/63-password-reset-event.png)
+
+![Account Disabled](screenshots/64-account-disabled-event.png)
+
+![Account Enabled](screenshots/65-account-enabled-event.png)
+
+![Account Unlocked](screenshots/66-account-unlocked-event.png)
+
+### Skills Demonstrated
+- Windows Event Viewer
+- Security log analysis
+- Authentication monitoring
+- Identity and Access Management (IAM)
+- Account auditing
+- Security incident investigation
+- Active Directory troubleshooting
+
+### Outcome
+Successfully investigated security events across a domain controller and domain-joined workstation. Verified that authentication failures, account lockouts, and administrative account changes were recorded in Windows Security logs.
+
 # Skills Developed
 - System Administration
 - Identity and Access Management (IAM)
